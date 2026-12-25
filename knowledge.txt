@@ -1,0 +1,3 @@
+Bridge Automations offers three core packages: Starter AI Chatbot ($450 one-time), Voice Receptionist ($750 setup + $150/mo), and Custom Enterprise RAG ($1,200+).
+[Source: SLA_Policy.pdf | Page 2] Standard delivery timeline for a custom RAG chatbot MVP is 3 to 4 business days, including full source code, Docker setup, and documentation.
+Live engineering support operates Monday through Saturday from 10:00 AM to 8:00 PM IST.
